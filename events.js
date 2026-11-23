@@ -108,6 +108,22 @@ const EVENTS = [
     soldOut: false
   },
   {
+    slug: "padel-14",
+    icon: "🎾",
+    sheet: "Padel 14.12.",
+    max: 32,
+    fewAt: 15,
+    date: "2026-12-14",
+    title: "Padel Americano",
+    text: "Americano-Turnier auf 4 Feldern. Deine Spielstärke gibst du bei der Anmeldung selbst an – von 1 (Anfänger) bis 4 (Profi), gern mit Tendenz in halben Schritten. Du wechselst jede Runde den Partner, am Ende zählen deine Punkte. Bitte mit vollem Namen anmelden.",
+    time: "Treffpunkt 19:50 Uhr · Start 20:00 Uhr",
+    place: "Padel City, Judengäßchen 1, 56218 Mülheim-Kärlich",
+    price: "5 € p. P. per PayPal direkt nach der Anmeldung · mit Wellpass kostenlos · 32 Plätze + Warteliste",
+    link: "https://tally.so/r/db9gdD",
+    waitlist: "https://tally.so/r/Yj4eaz",
+    soldOut: false
+  },
+  {
     slug: "darts",
     icon: "🎯",
     sheet: "Darts 30.12.",
