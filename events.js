@@ -140,20 +140,6 @@ const EVENTS = [
     soldOut: false
   },
   {
-    slug: "quiz",
-    icon: "🧠",
-    sheet: "Quiz 04.12.",
-    max: 32,
-    date: "2026-12-04",
-    title: "Quiz Night",
-    text: "Wir rätseln: Quiz Night mit kniffligen Fragen, Snacks, kalten Getränken und Preisen zu gewinnen. Du musst kein Genie sein, um mitzumachen – Spaß steht im Vordergrund. Bring gern Freunde mit, jede Person meldet sich einzeln mit vollem Namen an.",
-    time: "19:00 Uhr",
-    place: "Frankenstraße 21, 56068 Koblenz",
-    price: "10 € p. P. inkl. Snacks & Getränke · per PayPal direkt nach der Anmeldung · max. 32 Plätze",
-    link: "https://tally.so/r/OQll8R",
-    soldOut: false
-  },
-  {
     slug: "rosenmontag",
     icon: "🎭",
     sheet: "Rosenmontag 08.02.",
