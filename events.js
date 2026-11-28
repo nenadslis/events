@@ -73,7 +73,7 @@ const EVENTS = [
     place: "Frankenstraße 21, 56068 Koblenz",
     price: "5 € p. P. inkl. Glühwein oder Punsch",
     link: "https://tally.so/r/vXGqEv",
-    soldOut: false
+    soldOut: true
   },
   {
     slug: "padel-30",
