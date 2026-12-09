@@ -1,6 +1,6 @@
 // ===== EVENTS PFLEGEN: neues Event = neuer Eintrag in dieser Liste =====
 // date: Tag des Events (JJJJ-MM-TT). Vergangene Events verschwinden automatisch.
-// fewAt: ab wann "Nur noch X Plätze" (rot) kommt. Standard: Padel unter 15 freien Plätzen, sonst unter 10.
+// fewAt: ab wann "Nur noch X Plätze" (rot) kommt, Standard unter 10. Padel: immer automatisch ab der Hälfte (bei 32 Plätzen ab 16 freien).
 // sheet/max: Blattname in "Event-Teilnehmer" und Platzanzahl – Restplätze kommen automatisch aus dem Blatt "Plätze".
 // icon: kleines Symbol (Emoji) vor dem Titel.
 // soldOut: true setzen, wenn ausgebucht (Button wird grau – oder führt zur Warteliste, falls waitlist gesetzt).
@@ -80,7 +80,6 @@ const EVENTS = [
     icon: "🎾",
     sheet: "Padel 30.11.",
     max: 32,
-    fewAt: 15,
     date: "2026-11-30",
     title: "Padel Americano",
     text: "Americano-Turnier auf 4 Feldern. Deine Spielstärke gibst du bei der Anmeldung selbst an – von 1 (Anfänger) bis 4 (sehr guter Spieler), gern mit Tendenz in halben Schritten – unsere eigene Skala, nicht das Level aus der Padel City App. Du wechselst jede Runde den Partner, am Ende zählen deine Punkte. Bitte mit vollem Namen anmelden.",
@@ -96,7 +95,6 @@ const EVENTS = [
     icon: "🎾",
     sheet: "Padel 07.12.",
     max: 32,
-    fewAt: 15,
     date: "2026-12-07",
     title: "Padel Americano",
     text: "Americano-Turnier auf 4 Feldern. Deine Spielstärke gibst du bei der Anmeldung selbst an – von 1 (Anfänger) bis 4 (sehr guter Spieler), gern mit Tendenz in halben Schritten – unsere eigene Skala, nicht das Level aus der Padel City App. Du wechselst jede Runde den Partner, am Ende zählen deine Punkte. Bitte mit vollem Namen anmelden.",
@@ -112,7 +110,6 @@ const EVENTS = [
     icon: "🎾",
     sheet: "Padel 14.12.",
     max: 32,
-    fewAt: 15,
     date: "2026-12-14",
     title: "Padel Americano",
     text: "Americano-Turnier auf 4 Feldern. Deine Spielstärke gibst du bei der Anmeldung selbst an – von 1 (Anfänger) bis 4 (sehr guter Spieler), gern mit Tendenz in halben Schritten – unsere eigene Skala, nicht das Level aus der Padel City App. Du wechselst jede Runde den Partner, am Ende zählen deine Punkte. Bitte mit vollem Namen anmelden.",
@@ -128,7 +125,6 @@ const EVENTS = [
     icon: "🎾",
     sheet: "Padel 21.12.",
     max: 32,
-    fewAt: 15,
     date: "2026-12-21",
     title: "Padel Americano",
     text: "Americano-Turnier auf 4 Feldern. Deine Spielstärke gibst du bei der Anmeldung selbst an – von 1 (Anfänger) bis 4 (sehr guter Spieler), gern mit Tendenz in halben Schritten – unsere eigene Skala, nicht das Level aus der Padel City App. Du wechselst jede Runde den Partner, am Ende zählen deine Punkte. Bitte mit vollem Namen anmelden.",
@@ -144,7 +140,6 @@ const EVENTS = [
     icon: "🎾",
     sheet: "Padel 28.12.",
     max: 32,
-    fewAt: 15,
     date: "2026-12-28",
     title: "Padel Americano",
     text: "Americano-Turnier auf 4 Feldern. Deine Spielstärke gibst du bei der Anmeldung selbst an – von 1 (Anfänger) bis 4 (sehr guter Spieler), gern mit Tendenz in halben Schritten – unsere eigene Skala, nicht das Level aus der Padel City App. Du wechselst jede Runde den Partner, am Ende zählen deine Punkte. Bitte mit vollem Namen anmelden.",
