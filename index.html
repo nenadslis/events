@@ -141,7 +141,7 @@
       const n = counts && e.sheet in counts ? counts[e.sheet] : null;
       const free = e.max && n !== null ? e.max - n : null;
       const full = e.soldOut || (free !== null && free <= 0);
-      const few = !full && !e.players && free !== null && free < (e.fewAt || 10);
+      const few = !full && !e.players && free !== null && free < (e.fewAt || (/^padel/.test(e.slug || "") ? 15 : 10));
       return `
       <article class="event${full ? " full" : ""}" id="${esc(e.slug || "")}">
         <span class="date">${esc(fmt.format(new Date(e.date + "T12:00:00")))}</span>

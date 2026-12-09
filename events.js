@@ -1,6 +1,6 @@
 // ===== EVENTS PFLEGEN: neues Event = neuer Eintrag in dieser Liste =====
 // date: Tag des Events (JJJJ-MM-TT). Vergangene Events verschwinden automatisch.
-// fewAt: ab wann "Nur noch X Plätze" kommt (Standard: unter 10).
+// fewAt: ab wann "Nur noch X Plätze" (rot) kommt. Standard: Padel unter 15 freien Plätzen, sonst unter 10.
 // sheet/max: Blattname in "Event-Teilnehmer" und Platzanzahl – Restplätze kommen automatisch aus dem Blatt "Plätze".
 // icon: kleines Symbol (Emoji) vor dem Titel.
 // soldOut: true setzen, wenn ausgebucht (Button wird grau – oder führt zur Warteliste, falls waitlist gesetzt).
