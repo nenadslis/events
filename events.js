@@ -182,6 +182,19 @@ const EVENTS = [
     soldOut: false
   },
   {
+    slug: "cocktailparty-22",
+    icon: "🍹",
+    sheet: "Cocktailparty 22.01.",
+    date: "2027-01-22",
+    title: "Cocktailparty im Büro",
+    text: "New Year, same office, different vibe! Wir starten gemeinsam ins neue Jahr und lassen unsere legendäre Cocktailparty im Büro wieder aufleben. Gute Drinks, gute Musik und noch bessere Gesellschaft, so kann 2027 beginnen. Bring gern Freunde mit, jede Person meldet sich einzeln mit vollem Namen an.",
+    time: "Freitag ab 19:30 Uhr",
+    place: "Frankenstraße 21, 56068 Koblenz",
+    price: "10 € Eintritt p. P. inkl. All you can drink Cocktails · per PayPal direkt nach der Anmeldung",
+    link: "https://tally.so/r/dbPGRA",
+    soldOut: false
+  },
+  {
     slug: "rosenmontag",
     icon: "🎭",
     sheet: "Rosenmontag 08.02.",
