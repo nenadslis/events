@@ -164,7 +164,7 @@ const EVENTS = [
     place: "Frankenstraße 21, 56068 Koblenz",
     price: "5 € p. P. inkl. Getränke und Snacks · per PayPal direkt nach der Anmeldung · max. 30 Leute, davon 16 Mitspieler",
     link: "https://tally.so/r/1W4011",
-    soldOut: false
+    soldOut: true
   },
   {
     slug: "padel-04",
