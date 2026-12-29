@@ -197,6 +197,21 @@ const EVENTS = [
     soldOut: false
   },
   {
+    slug: "padel-18",
+    icon: "🎾",
+    sheet: "Padel 18.01.",
+    max: 32,
+    date: "2027-01-18",
+    title: "Padel Americano",
+    text: "Americano-Turnier auf 4 Feldern. Deine Spielstärke gibst du bei der Anmeldung selbst an – von 1 (Anfänger) bis 4 (sehr guter Spieler), gern mit Tendenz in halben Schritten – unsere eigene Skala, nicht das Level aus der Padel City App. Du wechselst jede Runde den Partner, am Ende zählen deine Punkte. Bitte mit vollem Namen anmelden.",
+    time: "Treffpunkt 19:50 Uhr · Start 20:00 Uhr",
+    place: "Padel City, Judengäßchen 1, 56218 Mülheim-Kärlich",
+    price: "5 € p. P. per PayPal direkt nach der Anmeldung · mit Wellpass kostenlos · 32 Plätze + Warteliste",
+    link: "https://tally.so/r/YjrZMz",
+    waitlist: "https://tally.so/r/6DRdvo",
+    soldOut: false
+  },
+  {
     slug: "cocktailparty-22",
     icon: "🍹",
     sheet: "Cocktailparty 22.01.",
